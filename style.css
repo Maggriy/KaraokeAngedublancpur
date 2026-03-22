@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+div.Up {
+    background-color: black;
+    flex: 1;
+    
+}
+
+div.Down {
+    background-color: rgb(28, 33, 48);
+    flex: 1;
+}
+
+
+#Lyric {
+    color: white;
+    font-size: 35px;
+    white-space: pre-line;
+    text-align: center;
+
+    opacity: 1;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.Fadeout {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+#NanahiChan {
+    width: 50%;
+    max-width: 300px;
+    display: block;
+    margin: 0 auto;
+}
